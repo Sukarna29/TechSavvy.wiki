@@ -1,2 +1,2 @@
-Welcome to the TechSavvy wiki!
-Abc
+
+Trial and error. Let's test the GitHub for initiation
