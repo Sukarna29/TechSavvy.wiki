@@ -12,3 +12,5 @@ Trial and error. Let's test the GitHub for initiation
 | Concept | Use it for providing Conceptual Information |
 | Task    | Use it for providing instructional Information |
 | Reference | Use it for providing traditional Information |
+
+https://github.com/Sukarna29/TechSavvy/blob/main/Jai-Maa-Kali-Mahakali-Mata-Photo-Image.jpg
