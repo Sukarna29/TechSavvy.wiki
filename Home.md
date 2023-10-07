@@ -14,3 +14,5 @@ Trial and error. Let's test the GitHub for initiation
 | Reference | Use it for providing traditional Information |
 
 https://github.com/Sukarna29/TechSavvy/blob/main/Jai-Maa-Kali-Mahakali-Mata-Photo-Image.jpg
+
+32fddc19c04f62a8e76ba23daac4c368a48e0bc6
