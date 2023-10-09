@@ -15,9 +15,5 @@ Trial and error. Let's test the GitHub for initiation
 | Task    | Use it for providing instructional Information |
 | Reference | Use it for providing traditional Information |
 
-https://github.com/Sukarna29/TechSavvy/blob/main/Jai-Maa-Kali-Mahakali-Mata-Photo-Image.jpg
-
-32fddc19c04f62a8e76ba23daac4c368a48e0bc6
-
-https://github.com/Sukarna29/TechSavvy.git
+![FB_IMG_1579301860499](https://github.com/Sukarna29/TechSavvy/assets/147030095/2239614a-6b62-418f-86a3-e0de962da4c4)
 
