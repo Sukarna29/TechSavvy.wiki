@@ -2,9 +2,14 @@
 **How to insert table of Content**
 
 create links to the heading- Separate spaces in the title with dash (-)
+
 # Table of Content
-1. [My Topic Title](# My_Topic_Title)
-2. [My Topic Subtitle] 
+1. [My Topic Title](#Heading_1)
+2. [My Topic Subtitle](#Heading_2)
+
+# Introduction to Google Analytics 4
+## What is Google Analytics 4
+### in-depth analysis of Google Analytics 4
 
 
 
