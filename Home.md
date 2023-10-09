@@ -4,7 +4,7 @@
 create links to the heading- Separate spaces in the title with dash (-)
 
 # Table of Content
-1. [Introduction To Google Analytics 4](#introduction-to-google-analytics-4)
+1. [Introduction to Google Analytics 4](#introduction-to-google-analytics-4)
 2. [What Is Google Analytics 4](#what-is-google-analytics-4)
 
 # Introduction to Google Analytics 4
