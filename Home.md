@@ -1,5 +1,6 @@
-(
+
 **How to insert table of Content**
+
 create links to the heading- Separate spaces in the title with dash (-)
 # Table of Content
 1. [My Topic Title](# My_Topic_Title)
